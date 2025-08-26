@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: rgba(20, 20, 20, 0.95);
+}
+
+h1{
+    font-size: 2rem;
+    color: #cbc8a4;
+    padding: 20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.controls{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#load-btn,
+#clear-btn,
+#upload-more{
+    background: bisque;
+    padding: 10px;
+    font-size: 1vmax;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1vmax;
+}
+
+#upload-more{
+    display: none;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 50%;
+}
+
+.loader{
+    display: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border-top: 3px solid #6ebeff;
+    border-right: 3px solid transparent;
+    margin-top: 20px;
+    animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.gallery-item{
+    display: flex;
+    max-width: 100%;
+}
+
+.gallery-img:hover{
+    opacity: 0.6;
+}
+
+.gallery-img{
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.error-connect{
+    display: none;
+    font-size: 24px;
+    color: red;
+}
